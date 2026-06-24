@@ -1,0 +1,39 @@
+Zahrat El-Rabea For Food Manufacturing — Corrected Production Validation
+Release: 1.1.0-final-content-controls
+Validation date: 2026-06-24
+
+REQUESTED CORRECTIONS
+PASS logo is rendered in its original colours with no white inversion filter
+PASS logo has a local fallback asset and a readable header surface
+PASS home media, major home headings and page hero content are editable in /eslammm
+PASS product title, image, gallery, description, packing and specifications remain dashboard-driven
+PASS every public product card shows the real product name on its image; no generic Featured Product badge
+PASS a real PDF brochure is included and downloadable through /download/brochure
+PASS brochure PDF, download name, page text, button text and cover image are editable in /eslammm
+PASS content edits remain draft-only in the browser until an explicit Save button is pressed
+PASS all 13 editorial dashboard views expose a working Save action
+PASS modal Save closes only after a successful server save
+PASS public operational, localhost and browser-print instructions were removed
+
+UI VALIDATION
+PASS mobile logo loaded successfully; computed image filter is none
+PASS 6/6 product cards contain non-empty product-name badges
+PASS brochure page exposes one real /download/brochure action
+PASS no public page errors in home, products and brochure render tests
+PASS administration page-content and brochure views render without JavaScript errors
+PASS waiting after an edit produced zero PUT requests
+PASS pressing Save produced exactly one PUT request
+PASS uploading a brochure changed only the draft; pressing Save published its path
+
+HTTP AND DATA VALIDATION
+PASS authenticated PDF upload returned 201
+PASS PDF upload did not publish before explicit content save
+PASS content save returned 200 and synchronized the public fallback JSON
+PASS brochure download returned 200, application/pdf and attachment disposition
+PASS downloaded brochure begins with a valid PDF signature and is 29,321 bytes
+PASS JavaScript syntax, JSON parsing, icon identifiers and local assets validated
+PASS /eslammm remains the protected administration route
+PASS HOST defaults to 0.0.0.0 and PORT remains environment-controlled
+PASS public UI remains host-neutral with no localhost dependency
+
+RESULT: PASSED
